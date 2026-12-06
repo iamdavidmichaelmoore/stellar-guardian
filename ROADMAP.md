@@ -27,7 +27,7 @@ The legacy v1.0.0 single-file game remains available from git history and the
 
 ## Milestones
 
-### M0 — Project foundation *(this PR series)*
+### M0 — Project foundation _(this PR series)_
 
 - Vite + three.js project scaffold (ES modules, no legacy single-file entrypoint).
 - ESLint 9 flat config + Prettier.
@@ -85,7 +85,7 @@ rules and pacing as v1.0.0 (spot-checked against original constants).
 - Camera shake & hit-flash; title / pause / game-over screens; DOM HUD overlay
   (score, lives, bombs, weapon level, boss bar).
 
-**Acceptance:** deaths, bombs and boss kills feel *better* than v1.0.0; bloom/CRT
+**Acceptance:** deaths, bombs and boss kills feel _better_ than v1.0.0; bloom/CRT
 toggles default sensibly and hold 60fps.
 
 ### M5 — Audio & input polish
